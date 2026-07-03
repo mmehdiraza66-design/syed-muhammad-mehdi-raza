@@ -23,7 +23,15 @@ intelligence systems and industrial procurement automation.
 
 ## 🛠 Tech Stack
 
-n8n|python|openAI|vercel|make
+AI & Agents: LangChain, GPT-4 / OpenAI APIs, OpenRouter, Multi-tool AI agents, Prompt engineering, AI email generation 
+
+Automation: n8n (cloud & self-hosted), Make.com, Zapier, Apify, Playwright, Webhooks, HTTP REST APIs, Scheduled triggers 
+
+Web & Deploy: Lovable, Cursor, Vercel, Tally forms, Full-stack build and deployment, Landing page design 
+
+Data & APIs: Google Sheets API, Gmail API, Slack API, Calendly, Telegram API, LinkedIn data extraction, Web scraping 
+
+Programming: Python, Git, REST API integration, Automation scripting, Data analysis, Conditional logic & error handling
 
 ---
 
